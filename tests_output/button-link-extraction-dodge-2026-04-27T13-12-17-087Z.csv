@@ -1,0 +1,176 @@
+Index,data-fe-id,role,data-lid,data-context,href,target,tag,text,id,aria-label,visible
+1,Button,(no role),(NO DATA-LID),(NO DATA-CONTEXT),(no href),_self,div,"Skip to main content",(no id),"(no aria-label)",Yes
+2,Button,button,my-account,(NO DATA-CONTEXT),/myaccount.html,_self,a,"(no text)",(no id),"Hello {name}, Go to My Account",No
+3,Button,button,My Account,(NO DATA-CONTEXT),#,_self,a,"My Account",(no id),"(no aria-label)",No
+4,Button,link,my-dashboard,(NO DATA-CONTEXT),/myaccount.html#/dashboard,_self,a,"My Dashboard",(no id),"(no aria-label)",No
+5,Button,link,my-offers,(NO DATA-CONTEXT),/myaccount.html#/offers,_self,a,"My Offers",(no id),"(no aria-label)",No
+6,Button,link,my-builds,(NO DATA-CONTEXT),/myaccount.html#/builds,_self,a,"My Builds",(no id),"(no aria-label)",No
+7,Button,link,my-inventory,(NO DATA-CONTEXT),/myaccount.html#/inventory,_self,a,"My Inventory",(no id),"(no aria-label)",No
+8,Button,link,my-searches,(NO DATA-CONTEXT),/myaccount.html#/searches,_self,a,"My Searches",(no id),"(no aria-label)",No
+9,Button,link,my-garage,(NO DATA-CONTEXT),/myaccount.html#/garage,_self,a,"My Garage",(no id),"(no aria-label)",No
+10,Button,link,my-vehicle-orders,(NO DATA-CONTEXT),/myaccount.html#/vehicle-order-tracking/details,_self,a,"My Vehicle Orders",(no id),"(no aria-label)",No
+11,Button,link,my-profile,(NO DATA-CONTEXT),/myaccount.html#/profile,_self,a,"My Profile",(no id),"(no aria-label)",No
+12,Button,button,Logout,(NO DATA-CONTEXT),#,_self,a,"Logout",(no id),"(no aria-label)",No
+13,Button,button,sign-in-create,(NO DATA-CONTEXT),/login.html,_self,a,"Sign In / Create an Account",(no id),"Sign in to your account",Yes
+14,Button,link,top-nav-build-and-price,(NO DATA-CONTEXT),#app-bmo,_self,a,"BUILD & PRICE",(no id),"(no aria-label)",No
+15,Button,link,top-nav-shop-online,(NO DATA-CONTEXT),#app-ore,_self,a,"SHOP ONLINE",(no id),"(no aria-label)",No
+16,Button,link,top-nav-find-a-dealer,(NO DATA-CONTEXT),#app-dealer,_self,a,"FIND A DEALER",(no id),"(no aria-label)",No
+17,Button,link,sign-in-create,(NO DATA-CONTEXT),/login.html,_self,a,"Sign In / Create an Account",(no id),"(no aria-label)",No
+18,Button,button,logout,(NO DATA-CONTEXT),#,_self,a,"Logout",(no id),"(no aria-label)",No
+19,Button,link,explore-exterior,{"brand":"dodge"},/2027/charger/design.html#exterior,_self,a,"EXPLORE EXTERIOR",(no id),"(no aria-label)",Yes
+20,Button,button,R/T-EXPLORE,(NO DATA-CONTEXT),(no href),_self,a,"EXPLORE",(no id),"(no aria-label)",No
+21,Button,button,R/T PLUS-EXPLORE,(NO DATA-CONTEXT),(no href),_self,a,"EXPLORE",(no id),"(no aria-label)",No
+22,Button,button,SCAT PACK-EXPLORE,(NO DATA-CONTEXT),(no href),_self,a,"EXPLORE",(no id),"(no aria-label)",No
+23,Button,button,SCAT PACK PLUS-EXPLORE,(NO DATA-CONTEXT),(no href),_self,a,"EXPLORE",(no id),"(no aria-label)",No
+24,Button,button,DAYTONA SCAT PACK-EXPLORE,(NO DATA-CONTEXT),(no href),_self,a,"EXPLORE",(no id),"(no aria-label)",No
+25,Button,button,DAYTONA SCAT PACK PLUS-EXPLORE,(NO DATA-CONTEXT),(no href),_self,a,"EXPLORE",(no id),"(no aria-label)",No
+26,(NO DATA-FE-ID),button,top-nav-vehicles-open,(NO DATA-CONTEXT),#,(no target),a,"Vehicles",vehicles,"(no aria-label)",Yes
+27,(NO DATA-FE-ID),button,top-nav-shopping-tools-open,(NO DATA-CONTEXT),#,(no target),a,"SHOPPING TOOLS",shoppingtools,"(no aria-label)",Yes
+28,(NO DATA-FE-ID),button,top-nav-dodge-muscle-open,(NO DATA-CONTEXT),#,(no target),a,"DODGE MUSCLE",dodgemuscle,"(no aria-label)",Yes
+29,(NO DATA-FE-ID),button,top-nav-services-open,(NO DATA-CONTEXT),#,(no target),a,"SERVICES",services,"(no aria-label)",Yes
+30,CloseButton,button,(NO DATA-LID),(NO DATA-CONTEXT),(no href),(no target),button,"close",(no id),"CLOSE",No
+31,(NO DATA-FE-ID),button,priority-link-open,(NO DATA-CONTEXT),(no href),(no target),div,"Vehicles",(no id),"(no aria-label)",No
+32,(NO DATA-FE-ID),button,(NO DATA-LID),(NO DATA-CONTEXT),#,(no target),a,"Main Menu",(no id),"Main Menu",No
+33,(NO DATA-FE-ID),button,My Account,(NO DATA-CONTEXT),(no href),(no target),div,"My Account",signIn-accordion,"(no aria-label)",No
+34,(NO DATA-FE-ID),button,top-nav-flyout-shopping-tools:open,(NO DATA-CONTEXT),(no href),(no target),div,"SHOPPING TOOLS",(no id),"(no aria-label)",No
+35,(NO DATA-FE-ID),button,top-nav-flyout-dodge-muscle:open,(NO DATA-CONTEXT),(no href),(no target),div,"DODGE MUSCLE",(no id),"(no aria-label)",No
+36,(NO DATA-FE-ID),button,top-nav-flyout-services:open,(NO DATA-CONTEXT),(no href),(no target),div,"SERVICES",(no id),"(no aria-label)",No
+37,(NO DATA-FE-ID),button,previous,(NO DATA-CONTEXT),#,(no target),a,"Previous view",(no id),"previous",Yes
+38,(NO DATA-FE-ID),button,next,(NO DATA-CONTEXT),#,(no target),a,"Next view",(no id),"next",Yes
+39,Button/Button,button,dynamic-configurator-charger-DAYTONA SCAT PACK PLUS:EXPLORE 360,(NO DATA-CONTEXT),(no href),_self,button,"EXPLORE 360",(no id),"(no aria-label)",Yes
+40,(NO DATA-FE-ID),button,dynamic-configurator-charger-DAYTONA SCAT PACK PLUS--exterior:drive,(NO DATA-CONTEXT),(no href),(no target),button,"drive",data-options-0,"(no aria-label)",Yes
+41,(NO DATA-FE-ID),button,dynamic-configurator-charger-DAYTONA SCAT PACK PLUS--exterior:Exterior Colors with Glass Roof,(NO DATA-CONTEXT),(no href),(no target),button,"exterior colors with glass roof",data-options-1,"(no aria-label)",Yes
+42,(NO DATA-FE-ID),button,dynamic-configurator-charger-DAYTONA SCAT PACK PLUS--exterior:Two-Tone Exterior Colors with Black Steel Roof,(NO DATA-CONTEXT),(no href),(no target),button,"two-tone exterior colors with black steel roof",data-options-2,"(no aria-label)",Yes
+43,(NO DATA-FE-ID),button,dynamic-configurator-charger-DAYTONA SCAT PACK PLUS--exterior:Wheels,(NO DATA-CONTEXT),(no href),(no target),button,"wheels",data-options-3,"(no aria-label)",Yes
+44,Button/Button,button,dynamic-configurator-charger-daytona_scat_pack_plus:BUILD & PRICE,{"brand":"dodge","year":"2026","vehicle":"charger","ccode":"CUD202614LB7S29B","llp":"2DF","trim":"daytona_scat_pack_plus","options":"APP,PBJ-QX8,X7,ELD,DCC,TPL,WS5,Y9,UBX,25F,MXS","configurationString":"eJxlld1yokAQhV-IrfIno_ESUEwRpFA0tHtBfJA8_HJG1vQ5U6mycj5mhs-2aX5-VqHKltki_vXZ49DsH-P0ka1_2bgvS1kzXrvGoXHog4_33ZSe-ZiNedf5407Wj7fC_Hrbfi9W_hbTlsd9N3ZF_eds73oFJzTF3wm87tGceh-Pk56L9VdNiw87jicfLxVdrQfa27Z72luUfNSS9nYnjuRc5nxU-0mx_OIb3eioIueT-eqFqtFUK75Kzv2t4EpufLSr8Rcc6KgPOspy-gplzqX7oB_lUtHJedvGf6FaZlODSbz6OJRLjsHH-zam9TPl-bP5lvPa_ujj1EuuOade3dHeLvfx9Nn7-8T2LOqIgkP71m-KqOoS1LwlqOsTdNkkqD8kaNgmyGpB3wuqQ7dvX_Jrh2b54JDIA4k8kMgDiTyQyAOJPJCpF-aDl6-6RB5IKg80yweHRB5I5IFEHkjkgUQeyNRLK9-8JfJAIg8klQea5YNDIg8k8kAiDyTyQKZeKt_1iTyQyAOJPJBUHmiWDw6JPJDIA4k8kKmXyl82iTyQyAOJPJDIA0nlgWb54JDIA4k8kKmXyveHRB5I5IFEHkjkgUQeSCoPNMsHh0QeyNRLH9hhm8gDiTyQyAOJPJDIA4k8kFQeaJYPDpl6qbzVibylc97SOW_pnLd0zls65y2d85bOefud8-GF_suvHaFGOuNdsPRrzhiwTDC1mGAUMMHzxQRNywSdwATlZWLqY7oEYO3BsaEfKL4z3jP_bo6TmFGcb4zi1GAUn0VGscMZxb4h9A8QT5Kt","zipcode":"63119","zipStateCode":"MO","adobe_mc":"78424258988020168314511757526369526507"},#app-bmo,_self,a,"BUILD & PRICE",(no id),"(no aria-label)",Yes
+45,Button/Button,button,dynamic-configurator-charger-daytona_scat_pack_plus:SEARCH NEW INVENTORY,{"brand":"dodge","year":"2026","vehicle":"charger","ccode":"CUD202614LB7S29B","llp":"2DF","trim":"daytona_scat_pack_plus","options":"APP,PBJ-QX8,X7,ELD,DCC,TPL,WS5,Y9,UBX,25F,MXS","configurationString":"eJxlld1yokAQhV-IrfIno_ESUEwRpFA0tHtBfJA8_HJG1vQ5U6mycj5mhs-2aX5-VqHKltki_vXZ49DsH-P0ka1_2bgvS1kzXrvGoXHog4_33ZSe-ZiNedf5407Wj7fC_Hrbfi9W_hbTlsd9N3ZF_eds73oFJzTF3wm87tGceh-Pk56L9VdNiw87jicfLxVdrQfa27Z72luUfNSS9nYnjuRc5nxU-0mx_OIb3eioIueT-eqFqtFUK75Kzv2t4EpufLSr8Rcc6KgPOspy-gplzqX7oB_lUtHJedvGf6FaZlODSbz6OJRLjsHH-zam9TPl-bP5lvPa_ujj1EuuOade3dHeLvfx9Nn7-8T2LOqIgkP71m-KqOoS1LwlqOsTdNkkqD8kaNgmyGpB3wuqQ7dvX_Jrh2b54JDIA4k8kMgDiTyQyAOJPJCpF-aDl6-6RB5IKg80yweHRB5I5IFEHkjkgUQeyNRLK9-8JfJAIg8klQea5YNDIg8k8kAiDyTyQKZeKt_1iTyQyAOJPJBUHmiWDw6JPJDIA4k8kKmXyl82iTyQyAOJPJDIA0nlgWb54JDIA4k8kKmXyveHRB5I5IFEHkjkgUQeSCoPNMsHh0QeyNRLH9hhm8gDiTyQyAOJPJDIA4k8kFQeaJYPDpl6qbzVibylc97SOW_pnLd0zls65y2d85bOefud8-GF_suvHaFGOuNdsPRrzhiwTDC1mGAUMMHzxQRNywSdwATlZWLqY7oEYO3BsaEfKL4z3jP_bo6TmFGcb4zi1GAUn0VGscMZxb4h9A8QT5Kt","zipcode":"63119","zipStateCode":"MO","adobe_mc":"78424258988020168314511757526369526507"},#app-sni,_self,a,"SEARCH NEW INVENTORY",(no id),"(no aria-label)",Yes
+46,(NO DATA-FE-ID),button,gallery-click-0,(NO DATA-CONTEXT),#,(no target),a,"Display",(no id),"(no aria-label)",Yes
+47,(NO DATA-FE-ID),button,gallery-click-1,(NO DATA-CONTEXT),#,(no target),a,"Display",(no id),"(no aria-label)",Yes
+48,(NO DATA-FE-ID),button,gallery-click-2,(NO DATA-CONTEXT),#,(no target),a,"Display",(no id),"(no aria-label)",Yes
+49,(NO DATA-FE-ID),button,gallery-click-3,(NO DATA-CONTEXT),#,(no target),a,"Display",(no id),"(no aria-label)",Yes
+50,(NO DATA-FE-ID),button,gallery-click-4,(NO DATA-CONTEXT),#,(no target),a,"Display",(no id),"(no aria-label)",Yes
+51,(NO DATA-FE-ID),button,gallery-click-5,(NO DATA-CONTEXT),#,(no target),a,"Display",(no id),"(no aria-label)",Yes
+52,Link,button,footer-legal-safety-and-trademark-information,(NO DATA-CONTEXT),/ownership-statements.html,modal,a,"Legal, Safety and Trademark Information",(no id),"Legal, Safety and Trademark Information",Yes
+53,Link,button,footer-ai-terms-of-use,(NO DATA-CONTEXT),/ai-terms-of-use.html,modal,a,"AI Terms of Use",(no id),"AI Terms of Use",Yes
+54,Link,link,country-selector,(NO DATA-CONTEXT),https://www.fcacountryfinder.com/dodge.html,_blank,a,"Find Your Country",(no id),"Find Your Country Open in a new window",No
+55,Link,link,top-nav-top-nav-dodge-logo,(NO DATA-CONTEXT),/,_self,a,"(no text)",(no id),"Dodge",Yes
+56,(NO DATA-FE-ID),link,top-nav-dodge-garage,(NO DATA-CONTEXT),https://www.dodgegarage.com,_blank,a,"Dodge Garage",dodgegarage,"Dodge Garage Open in a new window",Yes
+57,(NO DATA-FE-ID),link,top-nav-dodge-merchandise,(NO DATA-CONTEXT),https://www.life.dodge.com/?_gl=1*ufyj93*_gcl_au*MTEzOTQ0MTQ4Ny4xNzM5ODg4OTY0,_blank,a,"DODGE MERCHANDISE",dodgemerchandise,"DODGE MERCHANDISE Open in a new window",Yes
+58,(NO DATA-FE-ID),link,top-nav-find-a-dealer,(NO DATA-CONTEXT),#app-dealer,_self,a,"FIND A DEALER",(no id),"(no aria-label)",Yes
+59,(NO DATA-FE-ID),link,top-nav-shop-online,(NO DATA-CONTEXT),#app-ore,_self,a,"SHOP ONLINE",(no id),"(no aria-label)",Yes
+60,(NO DATA-FE-ID),link,top-nav-build-and-price,(NO DATA-CONTEXT),#app-bmo,_self,a,"BUILD & PRICE",(no id),"(no aria-label)",Yes
+61,Link,link,top-nav-dodge-garage,(NO DATA-CONTEXT),https://www.dodgegarage.com,_self,a,"Dodge Garage",(no id),"Dodge Garage",No
+62,Link,link,top-nav-dodge-merchandise,(NO DATA-CONTEXT),https://www.life.dodge.com/?_gl=1*ufyj93*_gcl_au*MTEzOTQ0MTQ4Ny4xNzM5ODg4OTY0,_self,a,"DODGE MERCHANDISE",(no id),"DODGE MERCHANDISE",No
+63,Link,link,(NO DATA-LID),(NO DATA-CONTEXT),/2026/charger.html,_self,a,"2026",(no id),"2026",Yes
+64,Link,link,sec-nav-overview,(NO DATA-CONTEXT),/2027/charger.html,_self,a,"Overview",(no id),"Overview",Yes
+65,Link,link,sec-nav-performance,(NO DATA-CONTEXT),/2027/charger/performance.html,_self,a,"Performance",(no id),"Performance",Yes
+66,Link,link,sec-nav-design,(NO DATA-CONTEXT),/2027/charger/design.html,_self,a,"Design",(no id),"Design",Yes
+67,Link,link,sec-nav-trims,(NO DATA-CONTEXT),/2027/charger/trims.html,_self,a,"Trims",(no id),"Trims",Yes
+68,Link,link,sec-nav-technology,(NO DATA-CONTEXT),/2027/charger/technology.html,_self,a,"Technology",(no id),"Technology",Yes
+69,Link,link,sec-nav-gallery,(NO DATA-CONTEXT),/2027/charger/gallery.html,_self,a,"Gallery",(no id),"Gallery",Yes
+70,Link,link,sec-nav-specs,(NO DATA-CONTEXT),/2027/charger/specs.html,_self,a,"Specs",(no id),"Specs",Yes
+71,Link,link,sec-nav-faq,(NO DATA-CONTEXT),/2027/charger/faq.html,_self,a,"FAQ",(no id),"FAQ",Yes
+72,Link,link,top-nav-find-a-dealer,(NO DATA-CONTEXT),#app-dealer,_self,a,"Find a Dealer",(no id),"Find a Dealer",No
+73,Link,link,top-nav-shop-online,(NO DATA-CONTEXT),#app-ore,_self,a,"Shop online",(no id),"Shop online",No
+74,Link,link,top-nav-build-and-price,(NO DATA-CONTEXT),#app-bmo,_self,a,"BUILD & PRICE",(no id),"BUILD & PRICE",No
+75,AlfaButton,link,explore-performance,{"brand":"dodge","year":"2026","vehicle":"charger-2d","model":"","trim":""},/2027/charger/performance.html,_self,a,"EXPLORE PERFORMANCE",(no id),"(no aria-label)",Yes
+76,AlfaButton,link,explore-design,{"brand":"dodge","year":"2026","vehicle":"charger-2d","model":"","trim":""},/2027/charger/design.html,_self,a,"EXPLORE DESIGN",(no id),"(no aria-label)",Yes
+77,AlfaButton,link,explore-trims,{"brand":"dodge","year":"2026","vehicle":"","model":"","trim":""},/2027/charger/trims.html,_self,a,"EXPLORE TRIMS",(no id),"(no aria-label)",Yes
+78,AlfaButton,link,explore-technology,{"brand":"dodge","year":"2026","vehicle":"charger-2d","model":"","trim":""},/2027/charger/technology.html,_self,a,"EXPLORE TECHNOLOGY",(no id),"(no aria-label)",Yes
+79,AlfaButton,link,explore-safety-&-security,{"brand":"dodge","year":"2026","vehicle":"charger-2d","model":"","trim":""},/2027/charger/technology.html#next-level-security,_self,a,"EXPLORE SAFETY & SECURITY",(no id),"(no aria-label)",Yes
+80,AlfaButton,link,explore-full-gallery,{"brand":"dodge","year":"2026","vehicle":"charger-2d","model":"","trim":""},/2027/charger/gallery.html,_self,a,"EXPLORE FULL GALLERY",(no id),"(no aria-label)",Yes
+81,Link,link,driveability,(NO DATA-CONTEXT),https://www.fcausdriveability.com/,_blank,a,"(no text)",(no id),"Stellantis Drivability Open in a new window",Yes
+82,Link,link,contact-us,(NO DATA-CONTEXT),https://fcagroup.my.site.com/Dodge,_blank,a,"Contact Us",(no id),"Contact Us Open in a new window",Yes
+83,Link,link,site-map,(NO DATA-CONTEXT),/sitemap.html,_self,a,"Site Map",(no id),"Site Map",Yes
+84,Link,link,careers,(NO DATA-CONTEXT),http://www.fcagroupcareers.com/Pages/default.aspx,_blank,a,"Careers",(no id),"Careers Open in a new window",Yes
+85,Link,link,find-your-country,(NO DATA-CONTEXT),https://www.fcacountryfinder.com/,_blank,a,"Find Your Country",(no id),"Find Your Country Open in a new window",Yes
+86,Link,link,espanol,(NO DATA-CONTEXT),#espanol,_self,a,"Español",(no id),"Español",Yes
+87,Link,link,footer-hornet,(NO DATA-CONTEXT),/hornet.html,_self,a,"Hornet",(no id),"Hornet",Yes
+88,Link,link,footer-durango,(NO DATA-CONTEXT),/durango.html,_self,a,"Durango",(no id),"Durango",Yes
+89,Link,link,footer-charger,(NO DATA-CONTEXT),/charger.html,_self,a,"Charger",(no id),"Charger",Yes
+90,Link,link,footer-daytona-charger,(NO DATA-CONTEXT),/2025/charger.html,_self,a,"Charger Daytona",(no id),"Charger Daytona",Yes
+91,Link,link,footer-fca-work-vehicles,(NO DATA-CONTEXT), https://www.fcausfleet.com,_blank,a,"FCA Work Vehicles",(no id),"FCA Work Vehicles Open in a new window",Yes
+92,Link,link,footer-ram-trucks,(NO DATA-CONTEXT),https://www.ramtrucks.com/,_blank,a,"Ram Trucks",(no id),"Ram Trucks Open in a new window",Yes
+93,Link,link,footer-all-muscle-cars-and-suvs,(NO DATA-CONTEXT),/all-vehicles.html,_self,a,"All Muscle Cars & SUVs",(no id),"All Muscle Cars & SUVs",Yes
+94,Link,link,footer-warranty,(NO DATA-CONTEXT),/warranty.html,_self,a,"Warranty",(no id),"Warranty",Yes
+95,Link,link,footer-lemon-law,(NO DATA-CONTEXT),https://www.mopar.com/en-us/lemon-law.html,_blank,a,"Lemon Law, Warranty & Repair Help",(no id),"Lemon Law, Warranty & Repair Help Open in a new window",Yes
+96,Link,link,footer-how-to-disconnect-remote-vehicle-access,(NO DATA-CONTEXT),https://fcagroup.my.site.com/CSFCA/s/customer-details,_blank,a,"How to Disconnect Remote Vehicle Access",(no id),"How to Disconnect Remote Vehicle Access Open in a new window",Yes
+97,Link,link,footer-service-coupons,(NO DATA-CONTEXT),https://www.mopar.com/coupons/,_blank,a,"Service Coupons",(no id),"Service Coupons Open in a new window",Yes
+98,Link,link,footer-dodge-driveplus-mastercard,(NO DATA-CONTEXT),/exit.html?url=https://www.drivepluscard.com/258/dodge-oem,_self,a,"Dodge DrivePlus℠ Mastercard®",(no id),"Dodge DrivePlus℠ Mastercard<sup>&reg;</sup>",Yes
+99,Link,link,footer-shop-parts,(NO DATA-CONTEXT),https://www.mopar.com/shop/?RefID=093db3f7-8be7-448c-9a57-6db6948df7b5,_blank,a,"Shop Parts",(no id),"Shop Parts Open in a new window",Yes
+100,Link,link,footer-mopar-vehicle-protection,(NO DATA-CONTEXT),https://www.mopar.com/dodge/en-us/care/mopar-vehicle-protection.html,_blank,a,"FlexCare Vehicle Protection",(no id),"FlexCare Vehicle Protection Open in a new window",Yes
+101,Link,link,footer-find-your-uconnect-system,(NO DATA-CONTEXT),/uconnect.html?_ga=2.251225542.1109556249.1714411968-1513059954.1712159262#systems,_self,a,"Find Your Uconnect® System",(no id),"Find Your Uconnect<sup>&reg;</sup> System",Yes
+102,Link,link,footer-power-brokers-dealer-list,(NO DATA-CONTEXT),/exit.html?url=https://www.dodgegarage.com/power-brokers-dealers,_blank,a,"Power Brokers Dealer List",(no id),"Power Brokers Dealer List Open in a new window",Yes
+103,Link,link,footer-Direction-Connection-Performance-Catalog,(NO DATA-CONTEXT),/exit.html?url=https://www.dodgegarage.com/direct-connection-catalog/,_blank,a,"Direction Connection Performance Catalog",(no id),"Direction Connection Performance Catalog Open in a new window",Yes
+104,Link,link,footer-shop-direct-connection-performance-parts-online,(NO DATA-CONTEXT),/exit.html?url=http://dcperformance.com/,_blank,a,"Shop Direct Connection Performance Parts Online",(no id),"Shop Direct Connection Performance Parts Online Open in a new window",Yes
+105,Link,link,footer- build-and-price-a-vehicle,(NO DATA-CONTEXT),#app-bmo,_self,a,"Build & Price",(no id),"Build & Price",Yes
+106,Link,link,footer-compare-models,(NO DATA-CONTEXT),#app-compare,_self,a,"Compare Models",(no id),"Compare Models",Yes
+107,Link,link,footer-specs,(NO DATA-CONTEXT),#app-specs,_self,a,"Specs",specs,"Specs",Yes
+108,Link,link,footer-get-a-brochure,(NO DATA-CONTEXT),#app-brochure,_self,a,"Get a Brochure",(no id),"Get a Brochure",Yes
+109,Link,link,footer-sign-up-for-updates,(NO DATA-CONTEXT),#app-sufu,_self,a,"Sign up for Updates",(no id),"Sign up for Updates",Yes
+110,Link,link,footer-search-new-inventory,(NO DATA-CONTEXT),#app-sni,_self,a,"Search New Inventory",(no id),"Search New Inventory",Yes
+111,Link,link,footer-shop-online,(NO DATA-CONTEXT),#app-ore,_self,a,"Shop Online",(no id),"Shop Online",Yes
+112,Link,link,footer-find-a-dealer,(NO DATA-CONTEXT),#app-dealer,_self,a,"Find a Dealer",(no id),"Find a Dealer",Yes
+113,Link,link,footer-dodge-dealers,(NO DATA-CONTEXT),/directory.html,_self,a,"Dodge Dealers",(no id),"Dodge Dealers",Yes
+114,Link,link,footer-schedule-a-test-drive,(NO DATA-CONTEXT),#app-testdrive,_self,a,"Schedule a Test Drive",(no id),"Schedule a Test Drive",Yes
+115,Link,link,footer-certified-pre-owned-inventory,(NO DATA-CONTEXT),#app-preownedinventory,_blank,a,"Certified Pre-Owned Inventory",(no id),"Certified Pre-Owned Inventory Open in a new window",Yes
+116,Link,link,footer-services-overview,(NO DATA-CONTEXT),/services.html,_self,a,"Services Overview",(no id),"Services Overview",Yes
+117,Link,link,footer-dodge-financing,(NO DATA-CONTEXT), https://www.stellantis-fs.com,_blank,a,"Financing",(no id),"Financing Open in a new window",Yes
+118,Link,link,footer-dodge-insurance,(NO DATA-CONTEXT),https://insurance.stellantis-fs.com/dodge,_blank,a,"Insurance",(no id),"Insurance Open in a new window",Yes
+119,Link,link,footer-dodge-protection-plans,(NO DATA-CONTEXT),https://www.mopar.com/dodge/en-us/care/mopar-vehicle-protection.html,_blank,a,"Protection Plans",(no id),"Protection Plans Open in a new window",Yes
+120,Link,link,footer-dodge-authentic-mopar-accessories,(NO DATA-CONTEXT),/gab.html,_blank,a,"Authentic Mopar Accessories",(no id),"Authentic Mopar Accessories Open in a new window",Yes
+121,Link,link,footer-dodge-brand-merchandise,(NO DATA-CONTEXT),https://www.life.dodge.com/,_blank,a,"Dodge Brand Merchandise",(no id),"Dodge Brand Merchandise Open in a new window",Yes
+122,Link,link,footer-dodge-connected-service,(NO DATA-CONTEXT),https://connect.dodge.com/us/en/login,_blank,a,"Connected Services",(no id),"Connected Services Open in a new window",Yes
+123,Link,link,footer-dodge-charge-home,(NO DATA-CONTEXT),https://www.free2movecharge.com/en/charge-home.html,_blank,a,"Charge - Home",(no id),"Charge - Home Open in a new window",Yes
+124,Link,link,footer-dodge-charge-go,(NO DATA-CONTEXT),https://www.free2movecharge.com/en/charge-go.html,_blank,a,"Charge - Go",(no id),"Charge - Go Open in a new window",Yes
+125,Link,link,footer-dodge-brand-owners-site,(NO DATA-CONTEXT),https://www.mopar.com/dodge/en-us.html,_self,a,"Dodge Brand Owner's Site",(no id),"Dodge Brand Owner's Site",Yes
+126,Link,link,footer-dodge-vehicle-order-tracking,(NO DATA-CONTEXT),/trackyourorder.html,_self,a,"Vehicle Order Tracking",(no id),"Vehicle Order Tracking",Yes
+127,Link,link,footer-dodge-vehicle-care,(NO DATA-CONTEXT),https://www.mopar.com/en-us/services.html,_blank,a,"Vehicle Care",(no id),"Vehicle Care Open in a new window",Yes
+128,Link,link,footer-dodge-mobility-and-rental,(NO DATA-CONTEXT),/free2move.html,_self,a,"Mobility and Rental",(no id),"Mobility and Rental",Yes
+129,Link,link,footer-recall-information,(NO DATA-CONTEXT),https://www.mopar.com/en-us/my-vehicle/recalls/search.html,_blank,a,"Recall Information",(no id),"Recall Information Open in a new window",Yes
+130,Link,link,footer-dodge-garage,(NO DATA-CONTEXT),https://www.dodgegarage.com/track-experience,_blank,a,"Radford Racing School - Dodge//SRT® Experience",(no id),"Radford Racing School - Dodge//SRT<sup>&reg;</sup> Experience Open in a new window",Yes
+131,Link,link,footer-commercials,(NO DATA-CONTEXT),/exit.html?url=http://www.youtube.com/user/dodge?feature=watch#p/c/F991979364CB7AFC&message=true,_blank,a,"Commercials",(no id),"Commercials Open in a new window",Yes
+132,Link,link,footer-dodge-muscle,(NO DATA-CONTEXT),/dodge-muscle.html,_self,a,"Dodge Muscle",(no id),"Dodge Muscle",Yes
+133,Link,link,content-dodge-hybrid-electric-vehicles-information ,(NO DATA-CONTEXT),/hybrid-and-electric-vehicles.html,_self,a,"Dodge Hybrid & Electric Vehicles Information",(no id),"Dodge Hybrid & Electric Vehicles Information",Yes
+134,Link,link,footer-view-incentives-and-offers,(NO DATA-CONTEXT),#app-incentives,_self,a,"View Incentives & Offers",(no id),"View Incentives & Offers",Yes
+135,Link,link,footer-military-bonus-cash,(NO DATA-CONTEXT),/incentives/bonus_incentives.html,_self,a,"National Incentives",(no id),"National Incentives",Yes
+136,Link,link,footer-payment-calculator,(NO DATA-CONTEXT),#app-pe,_self,a,"Calculate Payment",(no id),"Calculate Payment",Yes
+137,Link,link,footer-trade-in-value,(NO DATA-CONTEXT),/kbb.html,_self,a,"Find Your Trade-in Value",(no id),"Find Your Trade-in Value",Yes
+138,Link,link,footer-get-a-quote,(NO DATA-CONTEXT),#app-gaq,_self,a,"Get a Quote",(no id),"Get a Quote",Yes
+139,Link,link,footer-current-dodge-lease-deals,(NO DATA-CONTEXT),/incentives/lease.html,_self,a,"Current Dodge Lease Deals",(no id),"Current Dodge Lease Deals",Yes
+140,Link,link,footer-current-dodge-apr-deals,(NO DATA-CONTEXT),/incentives/apr.html,_self,a,"Current Dodge APR Deals",(no id),"Current Dodge APR Deals",Yes
+141,Link,link,footer-apply-for-credit,(NO DATA-CONTEXT),/crossbrand_us/common/bridge/dodge/bridge.html?app=afc&referral=Dodge-Global-Footer,_blank,a,"Apply for Credit",(no id),"Apply for Credit Open in a new window",No
+142,Link,link,footer-estimate-your-credit,(NO DATA-CONTEXT),/estimate-your-credit.html,_self,a,"Estimate Your Credit",(no id),"Estimate Your Credit",Yes
+143,Link,link,footer-my-dashboard,(NO DATA-CONTEXT),/myaccount.html#/dashboard,_self,a,"My Dashboard",my-dashboard,"My Dashboard",Yes
+144,Link,link,footer-profile,(NO DATA-CONTEXT),/myaccount.html#/offers,_self,a,"My Offers",my-offers,"My Offers",Yes
+145,Link,link,footer-my-builds,(NO DATA-CONTEXT),/myaccount.html#/builds,_self,a,"My Builds",my-builds,"My Builds",Yes
+146,Link,link,footer-my-inventory,(NO DATA-CONTEXT),/myaccount.html#/inventory,_self,a,"My Inventory",my-inventory,"My Inventory",Yes
+147,Link,link,footer-my-searches,(NO DATA-CONTEXT),/myaccount.html#/searches,_self,a,"My Searches",my-searches,"My Searches",Yes
+148,Link,link,footer-my-garage,(NO DATA-CONTEXT),/myaccount.html#/garage,_self,a,"My Garage",my-garage,"My Garage",Yes
+149,Link,link,footer-vehicle-order-tracking/details,(NO DATA-CONTEXT),/myaccount.html#/vehicle-order-tracking/details,_self,a,"My Vehicle Orders",vehicle-order-tracking/details,"My Vehicle Orders",Yes
+150,Link,link,footer-privacy-policy,(NO DATA-CONTEXT),/crossbrand_us/privacy,_blank,a,"Privacy Policy",(no id),"Privacy Policy Open in a new window",Yes
+151,Link,link,footer-manage-your-privacy-choices,(NO DATA-CONTEXT), https://privacyportal-cdn.onetrust.com/dsarwebform/abdee64f-f547-46bd-97a7-f56d58479fce/1c3a169b-1230-4a2e-b664-8785e3763e2c.html ,_blank,a,"Manage Your Privacy Choices",(no id),"Manage Your Privacy Choices Open in a new window",Yes
+152,Link,link,footer-cookie-settings,(NO DATA-CONTEXT),javascript:Optanon.ToggleInfoDisplay();,_self,a,"Cookie Settings",cookie settings,"Cookie Settings",Yes
+153,Link,link,footer-data-privacy-framework-policy,(NO DATA-CONTEXT),/crossbrand_us/dpf_statement,_self,a,"Data Privacy Framework Policy",(no id),"Data Privacy Framework Policy",Yes
+154,Link,link,footer-copyright,(NO DATA-CONTEXT),/crossbrand_us/copyright.html,_blank,a,"Copyright",(no id),"Copyright Open in a new window",Yes
+155,Link,link,footer-terms-of-use,(NO DATA-CONTEXT),/crossbrand_us/terms-of-use.html,_blank,a,"Terms of Use",(no id),"Terms of Use Open in a new window",Yes
+156,Link,link,footer-accessibility,(NO DATA-CONTEXT),https://fcagroup.my.site.com/Dodge/s/article/What-steps-do-you-take-to-ensure-website-accessibility,_blank,a,"Accessibility",(no id),"Accessibility Open in a new window",Yes
+157,Link,link,footer-sms-terms,(NO DATA-CONTEXT),https://www.dodge.com/crossbrand_us/sms_privacy,_blank,a,"SMS Terms",(no id),"SMS Terms Open in a new window",Yes
+158,Link,link,footer-uconnect,(NO DATA-CONTEXT), /uconnect.html,_self,a,"(no text)",(no id),"u connect",Yes
+159,Link,link,footer-sirius,(NO DATA-CONTEXT),/uconnect/connectivity.html,_blank,a,"(no text)",(no id),"sirius xm Open in a new window",Yes
+160,Link,link,footer-spoticar,(NO DATA-CONTEXT),#app-preownedinventory,_blank,a,"(no text)",(no id),"spoticar Open in a new window",Yes
+161,Link,link,footer-instagram,(NO DATA-CONTEXT),/exit.html?url=https://www.instagram.com/dodgeofficial/,_blank,a,"Visit Dodge on Instagram",instagram,"Visit Dodge on Instagram Open in a new window",Yes
+162,Link,link,footer-twitter,(NO DATA-CONTEXT),/exit.html?url=https://twitter.com/dodge,_blank,a,"Visit Dodge on Twitter",(no id),"Visit Dodge on Twitter Open in a new window",Yes
+163,Link,link,footer-facebook,(NO DATA-CONTEXT),/exit.html?url=https://www.facebook.com/dodge,_blank,a,"Visit Dodge on Facebook",(no id),"Visit Dodge on Facebook Open in a new window",Yes
+164,Link,link,footer-youtube,(NO DATA-CONTEXT),/exit.html?url=https://www.youtube.com/dodge,_blank,a,"Visit Dodge on Youtube",youtube,"Visit Dodge on Youtube Open in a new window",Yes
+165,Link,link,footer-tiktok,(NO DATA-CONTEXT),/exit.html?url=https://www.tiktok.com/@dodge,_blank,a,"Visit Dodge on TikTok",tiktok,"Visit Dodge on TikTok Open in a new window",Yes
+166,Link,link,footer-dodge_garage,(NO DATA-CONTEXT),/exit.html?url=https://www.dodgegarage.com/,_blank,a,"(no text)",dodge_garage,"dodge_garage Open in a new window",Yes
+167,Link,link,fca,(NO DATA-CONTEXT),https://stellantis.com,_blank,a,"(no text)",(no id),"FCA Open in a new window",Yes
+168,Link,link,chrysler,(NO DATA-CONTEXT),https://www.chrysler.com/,_blank,a,"CHRYSLER",(no id),"CHRYSLER Open in a new window",Yes
+169,Link,link,dodge,(NO DATA-CONTEXT),https://www.dodge.com/,_blank,a,"DODGE",(no id),"DODGE Open in a new window",Yes
+170,Link,link,jeep,(NO DATA-CONTEXT),https://www.jeep.com/,_blank,a,"JEEP®",(no id),"JEEP&reg Open in a new window",Yes
+171,Link,link,ramtrucks,(NO DATA-CONTEXT),https://www.ramtrucks.com/,_blank,a,"RAM",(no id),"RAM Open in a new window",Yes
+172,Link,link,mopar,(NO DATA-CONTEXT),https://www.mopar.com/en-us.html,_blank,a,"MOPAR®",(no id),"MOPAR&reg Open in a new window",Yes
+173,Link,link,fiat,(NO DATA-CONTEXT),https://www.fiatusa.com/,_blank,a,"FIAT®",(no id),"FIAT&reg Open in a new window",Yes
+174,Link,link,alfa-romeo,(NO DATA-CONTEXT),https://www.alfaromeousa.com,_blank,a,"ALFA ROMEO",(no id),"ALFA ROMEO Open in a new window",Yes
+175,Link,link,pro-one-site,(NO DATA-CONTEXT),https://www.fcausfleet.com/,_blank,a,"STELLANTIS PRO ONE",(no id),"STELLANTIS PRO ONE Open in a new window",Yes

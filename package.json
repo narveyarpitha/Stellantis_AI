@@ -1,0 +1,31 @@
+{
+  "name": "playwright-qa",
+  "version": "1.0.0",
+  "description": "Playwright automation tests for Stellantis brands (RAM, Dodge, Jeep)",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:local": "USE_BROWSERSTACK=false npx playwright test",
+    "test:browserstack": "USE_BROWSERSTACK=true npx playwright test",
+    "test:local:headed": "HEADLESS=false USE_BROWSERSTACK=false npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "browserstack"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nightwatch/mobile-helper": "^2.0.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.0",
+    "dotenv": "^16.0.0",
+    "nightwatch": "^3.15.0"
+  }
+}

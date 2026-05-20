@@ -1,0 +1,1054 @@
+
+Running 1 test using 1 worker
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+📊 DATA-FE-ID="BUTTON" EXTRACTION FOR JEEP
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+🔐 Step 1: Logging into Jeep...
+✅ Login successful
+
+🌐 Step 2: Navigating to Jeep page...
+✅ Page loaded
+
+🔘 Step 3: Finding all elements with data-fe-id="Button"...
+
+   Found 53 elements with data-fe-id="Button"
+
+📋 Step 4: Extracting button data-lid, href, and data-context...
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+                                           JEEP - DATA-FE-ID="BUTTON" REPORT
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+📋 **SUMMARY:**
+
+| Metric | Count |
+|--------|-------|
+| Total data-fe-id="Button" Elements | 53 |
+| With Data-LID | 51 |
+| Missing Data-LID | 2 |
+| With data-context | 22 |
+| With href | 50 |
+| Visible | 29 ✅ |
+| Hidden | 24 ❌ |
+
+📊 **DETAILED TABLE - Data-FE-ID="Button" Elements:**
+
+| # | Data-FE-ID | Data-LID | Data-Context | Href | Text | Visible |
+|---|-----------|----------|-----------|------|------|---------|
+| 1 | Button | (NO DATA-LID) | (NO DATA-CONTEXT) | - | Skip to main content | ✅ |
+| 2 | Button | my-account | (NO DATA-CONTEXT) | /myaccount.html  | (no text) | ❌ |
+| 3 | Button | My Account | (NO DATA-CONTEXT) | # | My Account | ❌ |
+| 4 | Button | my-dashboard | (NO DATA-CONTEXT) | /myaccount.html#/dashboar... | My Dashboard | ❌ |
+| 5 | Button | my-offers | (NO DATA-CONTEXT) | /myaccount.html#/offers | My Offers | ❌ |
+| 6 | Button | my-builds | (NO DATA-CONTEXT) | /myaccount.html#/builds | My Builds | ❌ |
+| 7 | Button | my-inventory | (NO DATA-CONTEXT) | /myaccount.html#/inventor... | My Inventory | ❌ |
+| 8 | Button | my-searches | (NO DATA-CONTEXT) | /myaccount.html#/searches | My Searches | ❌ |
+| 9 | Button | my-garage | (NO DATA-CONTEXT) | /myaccount.html#/garage | My Garage | ❌ |
+| 10 | Button | my-vehicle-orders | (NO DATA-CONTEXT) | /myaccount.html#/vehicle-... | My Vehicle Orders | ❌ |
+| 11 | Button | my-profile | (NO DATA-CONTEXT) | /myaccount.html#/profile | My Profile | ❌ |
+| 12 | Button | Logout | (NO DATA-CONTEXT) | # | Logout | ❌ |
+| 13 | Button | sign-in-create | (NO DATA-CONTEXT) | /login.html | Sign In / Create an ... | ✅ |
+| 14 | Button | top-nav-build-and-pr... | (NO DATA-CONTEXT) | #app-bmo | BUILD & PRICE | ❌ |
+| 15 | Button | top-nav-shop-online | (NO DATA-CONTEXT) | #app-ore | SHOP ONLINE | ❌ |
+| 16 | Button | top-nav-find-a-deale... | (NO DATA-CONTEXT) | #app-dealer | FIND A DEALER | ❌ |
+| 17 | Button | sign-in-create | (NO DATA-CONTEXT) | /login.html | Sign In / Create an ... | ❌ |
+| 18 | Button | my-dashboard | (NO DATA-CONTEXT) | /myaccount.html#/dashboar... | My Dashboard | ❌ |
+| 19 | Button | my-offers | (NO DATA-CONTEXT) | /myaccount.html#/offers | My Offers | ❌ |
+| 20 | Button | my-builds | (NO DATA-CONTEXT) | /myaccount.html#/builds | My Builds | ❌ |
+| 21 | Button | my-inventory | (NO DATA-CONTEXT) | /myaccount.html#/inventor... | My Inventory | ❌ |
+| 22 | Button | my-searches | (NO DATA-CONTEXT) | /myaccount.html#/searches | My Searches | ❌ |
+| 23 | Button | my-garage | (NO DATA-CONTEXT) | /myaccount.html#/garage | My Garage | ❌ |
+| 24 | Button | my-vehicle-orders | (NO DATA-CONTEXT) | /myaccount.html#/vehicle-... | My Vehicle Orders | ❌ |
+| 25 | Button | my-profile | (NO DATA-CONTEXT) | /myaccount.html#/profile | My Profile | ❌ |
+| 26 | Button | logout | (NO DATA-CONTEXT) | # | Logout | ❌ |
+| 27 | Button | (NO DATA-LID) | (NO DATA-CONTEXT) | - | Skip to main navigat... | ✅ |
+| 28 | Button | button-find-yours-no... | (NO DATA-CONTEXT) | /vehicle-selector.sni.htm... | FIND YOURS NOW | ✅ |
+| 29 | Button | hero-1-declaration-o... | {"brand":"jeep","year":"2... | #app-sni  | VIEW INVENTORY | ✅ |
+| 30 | Button | button-build-your-no... | (NO DATA-CONTEXT) | #app-bmo | BUILD YOURS NOW | ✅ |
+| 31 | Button | button-learn-more | (NO DATA-CONTEXT) | /pricing-update.html  | LEARN MORE | ✅ |
+| 32 | Button | button-search-invent... | {"brand":"jeep","year":"2... | #app-sni | SEARCH INVENTORY | ✅ |
+| 33 | Button | button-learn-more | {"brand":"jeep","year":"2... | /pricing-update.html  | LEARN MORE | ✅ |
+| 34 | Button | button-explore | {"brand":"jeep","year":""... | /easter-jeep-safari.html | EXPLORE | ✅ |
+| 35 | Button | hero-1-explore-grand... | {"brand":"jeep","year":"2... | /wagoneer/grand-wagoneer.... | Explore Grand Wagone... | ✅ |
+| 36 | Button | hero-1-check-out-the... | {"brand":"jeep","year":"2... | /index/hero/illiza-hero/p... | Check Out The Video | ✅ |
+| 37 | Button | hero-1-button-explor... | {"brand":"jeep","year":"2... | /twelve4twelve/wrangler-r... | EXPLORE 2026 JEEP® W... | ✅ |
+| 38 | Button | hero-1-button-explor... | {"brand":"jeep","year":"2... | /buzz-models/gladiator.ht... | EXPLORE 2026 JEEP® G... | ✅ |
+| 39 | Button | hero-1-button-launch... | {"brand":"jeep","year":"2... | /index/hero/12x12-convoy/... | LAUNCH VIDEO | ✅ |
+| 40 | Button | hero-1-explore-the-2... | {"brand":"jeep","year":"2... | /cherokee.html | EXPLORE THE  2026 CH... | ✅ |
+| 41 | Button | button-discover-fox-... | {"brand":"jeep","year":"2... | /exit.html?url=https://ve... | DISCOVER FOX FACTORY... | ✅ |
+| 42 | Button | button-explore-limit... | {"brand":"jeep","year":""... | /buzz-models.html   | EXPLORE LIMITED EDIT... | ✅ |
+| 43 | Button | jeep-life-explore-je... | {"brand":"jeep","year":""... | /jeep-life.html | EXPLORE JEEP® LIFE | ✅ |
+| 44 | Button | awards-explore | {"brand":"jeep","year":"2... | /jeep-life/awards.html | EXPLORE | ✅ |
+| 45 | Button | shop-now | {"brand":"jeep"} | https://www.gear.jeep.com... | SHOP NOW(Open in a n... | ✅ |
+| 46 | Button | a-proud-sponsor-expl... | {"brand":"jeep"} | /jeep-life.html | EXPLORE | ✅ |
+| 47 | Button | promotile-follow-us-... | {"brand":"jeep"} | /exit.html?tname=jeep_you... | FOLLOW US ON YOUTUBE... | ✅ |
+| 48 | Button | promo-tile-follow-us... | {"brand":"jeep"} | /exit.html?tname=jeep_ins... | FOLLOW US ON INSTAGR... | ✅ |
+| 49 | Button | promo-tile-follow-us... | {"brand":"jeep"} | /exit.html/?tname=jeep_fa... | FOLLOW US ON FACEBOO... | ✅ |
+| 50 | Button | promotile-follow-us-... | {"brand":"jeep"} | /exit.html?tname=jeep_twi... | FOLLOW US ON TWITTER... | ✅ |
+| 51 | Button | promotile-follow-us-... | {"brand":"jeep"} | /exit.html?tname=jeep_you... | FOLLOW US ON LINKEDI... | ✅ |
+| 52 | Button | promotile-follow-us-... | {"brand":"jeep"} | /exit.html?tname=jeep_tik... | FOLLOW US ON TIKTOK(... | ✅ |
+| 53 | Button | search | (NO DATA-CONTEXT) | - | Search | ✅ |
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+🔍 **DETAILED VIEW - Each Button with All Attributes:**
+
+
+⚠️ Button 1:
+    data-fe-id: "Button"
+    data-lid: "(NO DATA-LID)"
+    data-context: "(NO DATA-CONTEXT)"
+    text: "Skip to main content"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "",
+      "data-lid": "",
+      "data-cats-id": "Skip to main content",
+      "data-fe-id": "Button"
+}
+
+✅ Button 2:
+    data-fe-id: "Button"
+    data-lid: "my-account"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html "
+    target: "_self"
+    text: "(no text)"
+    role: "button"
+    aria-label: "Hello {name}, Go to My Account"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-account",
+      "data-cats-id": "[object Object]",
+      "data-fe-id": "Button"
+}
+
+✅ Button 3:
+    data-fe-id: "Button"
+    data-lid: "My Account"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "#"
+    target: "_self"
+    text: "My Account"
+    role: "button"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-nav-top-nav",
+      "data-lid": "My Account",
+      "data-cats-id": "[object Object],My Account,[object Object]",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 4:
+    data-fe-id: "Button"
+    data-lid: "my-dashboard"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/dashboard"
+    target: "_self"
+    text: "My Dashboard"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-dashboard",
+      "data-cats-id": "My Dashboard",
+      "data-fe-id": "Button"
+}
+
+✅ Button 5:
+    data-fe-id: "Button"
+    data-lid: "my-offers"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/offers"
+    target: "_self"
+    text: "My Offers"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-offers",
+      "data-cats-id": "My Offers",
+      "data-fe-id": "Button"
+}
+
+✅ Button 6:
+    data-fe-id: "Button"
+    data-lid: "my-builds"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/builds"
+    target: "_self"
+    text: "My Builds"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-builds",
+      "data-cats-id": "My Builds",
+      "data-fe-id": "Button"
+}
+
+✅ Button 7:
+    data-fe-id: "Button"
+    data-lid: "my-inventory"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/inventory"
+    target: "_self"
+    text: "My Inventory"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-inventory",
+      "data-cats-id": "My Inventory",
+      "data-fe-id": "Button"
+}
+
+✅ Button 8:
+    data-fe-id: "Button"
+    data-lid: "my-searches"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/searches"
+    target: "_self"
+    text: "My Searches"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-searches",
+      "data-cats-id": "My Searches",
+      "data-fe-id": "Button"
+}
+
+✅ Button 9:
+    data-fe-id: "Button"
+    data-lid: "my-garage"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/garage"
+    target: "_self"
+    text: "My Garage"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-garage",
+      "data-cats-id": "My Garage",
+      "data-fe-id": "Button"
+}
+
+✅ Button 10:
+    data-fe-id: "Button"
+    data-lid: "my-vehicle-orders"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/vehicle-order-tracking/details"
+    target: "_self"
+    text: "My Vehicle Orders"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-vehicle-orders",
+      "data-cats-id": "My Vehicle Orders",
+      "data-fe-id": "Button"
+}
+
+✅ Button 11:
+    data-fe-id: "Button"
+    data-lid: "my-profile"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/profile"
+    target: "_self"
+    text: "My Profile"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-profile",
+      "data-cats-id": "My Profile",
+      "data-fe-id": "Button"
+}
+
+✅ Button 12:
+    data-fe-id: "Button"
+    data-lid: "Logout"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "#"
+    target: "_self"
+    text: "Logout"
+    role: "button"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "Logout",
+      "data-cats-id": "Logout",
+      "data-adobe-linktype": "func",
+      "data-fe-id": "Button"
+}
+
+✅ Button 13:
+    data-fe-id: "Button"
+    data-lid: "sign-in-create"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/login.html"
+    target: "_self"
+    text: "Sign In / Create an Account"
+    role: "button"
+    aria-label: "Sign in to your account"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "sign-in-create",
+      "data-cats-id": "Sign In / Create an Account",
+      "data-fe-id": "Button"
+}
+
+✅ Button 14:
+    data-fe-id: "Button"
+    data-lid: "top-nav-build-and-price"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "#app-bmo"
+    target: "_self"
+    text: "BUILD & PRICE"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "top-nav-build-and-price",
+      "data-cats-id": "BUILD & PRICE",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 15:
+    data-fe-id: "Button"
+    data-lid: "top-nav-shop-online"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "#app-ore"
+    target: "_self"
+    text: "SHOP ONLINE"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "top-nav-shop-online",
+      "data-cats-id": "SHOP ONLINE",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 16:
+    data-fe-id: "Button"
+    data-lid: "top-nav-find-a-dealer"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "#app-dealer"
+    target: "_self"
+    text: "FIND A DEALER"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "top-nav-find-a-dealer",
+      "data-cats-id": "FIND A DEALER",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 17:
+    data-fe-id: "Button"
+    data-lid: "sign-in-create"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/login.html"
+    target: "_self"
+    text: "Sign In / Create an Account"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "sign-in-create",
+      "data-cats-id": "Sign In / Create an Account",
+      "data-fe-id": "Button"
+}
+
+✅ Button 18:
+    data-fe-id: "Button"
+    data-lid: "my-dashboard"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/dashboard"
+    target: "_self"
+    text: "My Dashboard"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-dashboard",
+      "data-cats-id": "My Dashboard",
+      "data-fe-id": "Button"
+}
+
+✅ Button 19:
+    data-fe-id: "Button"
+    data-lid: "my-offers"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/offers"
+    target: "_self"
+    text: "My Offers"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-offers",
+      "data-cats-id": "My Offers",
+      "data-fe-id": "Button"
+}
+
+✅ Button 20:
+    data-fe-id: "Button"
+    data-lid: "my-builds"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/builds"
+    target: "_self"
+    text: "My Builds"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-builds",
+      "data-cats-id": "My Builds",
+      "data-fe-id": "Button"
+}
+
+✅ Button 21:
+    data-fe-id: "Button"
+    data-lid: "my-inventory"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/inventory"
+    target: "_self"
+    text: "My Inventory"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-inventory",
+      "data-cats-id": "My Inventory",
+      "data-fe-id": "Button"
+}
+
+✅ Button 22:
+    data-fe-id: "Button"
+    data-lid: "my-searches"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/searches"
+    target: "_self"
+    text: "My Searches"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-searches",
+      "data-cats-id": "My Searches",
+      "data-fe-id": "Button"
+}
+
+✅ Button 23:
+    data-fe-id: "Button"
+    data-lid: "my-garage"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/garage"
+    target: "_self"
+    text: "My Garage"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-garage",
+      "data-cats-id": "My Garage",
+      "data-fe-id": "Button"
+}
+
+✅ Button 24:
+    data-fe-id: "Button"
+    data-lid: "my-vehicle-orders"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/vehicle-order-tracking/details"
+    target: "_self"
+    text: "My Vehicle Orders"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-vehicle-orders",
+      "data-cats-id": "My Vehicle Orders",
+      "data-fe-id": "Button"
+}
+
+✅ Button 25:
+    data-fe-id: "Button"
+    data-lid: "my-profile"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/myaccount.html#/profile"
+    target: "_self"
+    text: "My Profile"
+    role: "link"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-navigation",
+      "data-lid": "my-profile",
+      "data-cats-id": "My Profile",
+      "data-fe-id": "Button"
+}
+
+✅ Button 26:
+    data-fe-id: "Button"
+    data-lid: "logout"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "#"
+    target: "_self"
+    text: "Logout"
+    role: "button"
+    visible: 👁️ No
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "main-nav",
+      "data-lid": "logout",
+      "data-cats-id": "Logout",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+⚠️ Button 27:
+    data-fe-id: "Button"
+    data-lid: "(NO DATA-LID)"
+    data-context: "(NO DATA-CONTEXT)"
+    text: "Skip to main navigation"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "",
+      "data-lid": "",
+      "data-cats-id": "Skip to main navigation",
+      "data-fe-id": "Button"
+}
+
+✅ Button 28:
+    data-fe-id: "Button"
+    data-lid: "button-find-yours-now"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/vehicle-selector.sni.html?app=sni "
+    target: "_self"
+    text: "FIND YOURS NOW"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "button-find-yours-now",
+      "data-cats-id": "FIND YOURS NOW",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 29:
+    data-fe-id: "Button"
+    data-lid: "hero-1-declaration-of-deals-view-inventory"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":"wrangler","modelYearCode":"CUJ202610"}"
+    href: "#app-sni "
+    target: "_self"
+    text: "VIEW INVENTORY"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"wrangler\",\"modelYearCode\":\"CUJ202610\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "hero-1-declaration-of-deals-view-inventory",
+      "data-cats-id": "VIEW INVENTORY",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 30:
+    data-fe-id: "Button"
+    data-lid: "button-build-your-now"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "#app-bmo"
+    target: "_self"
+    text: "BUILD YOURS NOW"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "button-build-your-now",
+      "data-cats-id": "BUILD YOURS NOW",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 31:
+    data-fe-id: "Button"
+    data-lid: "button-learn-more"
+    data-context: "(NO DATA-CONTEXT)"
+    href: "/pricing-update.html "
+    target: "_self"
+    text: "LEARN MORE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "button-learn-more",
+      "data-cats-id": "LEARN MORE",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 32:
+    data-fe-id: "Button"
+    data-lid: "button-search-inventory"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":""}"
+    href: "#app-sni"
+    target: "_self"
+    text: "SEARCH INVENTORY"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "button-search-inventory",
+      "data-cats-id": "SEARCH INVENTORY",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 33:
+    data-fe-id: "Button"
+    data-lid: "button-learn-more"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":""}"
+    href: "/pricing-update.html "
+    target: "_self"
+    text: "LEARN MORE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "button-learn-more",
+      "data-cats-id": "LEARN MORE",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 34:
+    data-fe-id: "Button"
+    data-lid: "button-explore"
+    data-context: "{"brand":"jeep","year":"","vehicle":""}"
+    href: "/easter-jeep-safari.html"
+    target: "_self"
+    text: "EXPLORE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"\",\"vehicle\":\"\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "button-explore",
+      "data-cats-id": "EXPLORE",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 35:
+    data-fe-id: "Button"
+    data-lid: "hero-1-explore-grand-wagoneer"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":""}"
+    href: "/wagoneer/grand-wagoneer.html "
+    target: "_self"
+    text: "Explore Grand Wagoneer"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "hero-1-explore-grand-wagoneer",
+      "data-cats-id": "Explore Grand Wagoneer",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 36:
+    data-fe-id: "Button"
+    data-lid: "hero-1-check-out-the-video"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":""}"
+    href: "/index/hero/illiza-hero/panel-1/modal-container.html"
+    target: "modal"
+    text: "Check Out The Video"
+    role: "button"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "hero-1-check-out-the-video",
+      "data-cats-id": "Check Out The Video",
+      "data-adobe-linktype": "func",
+      "data-fe-id": "Button"
+}
+
+✅ Button 37:
+    data-fe-id: "Button"
+    data-lid: "hero-1-button-explore-2026-jeep-wrangler-rockslide"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":"wrangler"}"
+    href: "/twelve4twelve/wrangler-rockslide.html"
+    target: "_self"
+    text: "EXPLORE 2026 JEEP® WRANGLER ROCKSLIDE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"wrangler\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "hero-1-button-explore-2026-jeep-wrangler-rockslide",
+      "data-cats-id": "EXPLORE 2026 JEEP® WRANGLER ROCKSLIDE",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 38:
+    data-fe-id: "Button"
+    data-lid: "hero-1-button-explore-2026-jeep-gladiator-rockslide"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":"wrangler"}"
+    href: "/buzz-models/gladiator.html#rockslide "
+    target: "_self"
+    text: "EXPLORE 2026 JEEP® GLADIATOR ROCKSLIDE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"wrangler\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "hero-1-button-explore-2026-jeep-gladiator-rockslide",
+      "data-cats-id": "EXPLORE 2026 JEEP® GLADIATOR ROCKSLIDE",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 39:
+    data-fe-id: "Button"
+    data-lid: "hero-1-button-launch-video"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":"wrangler"}"
+    href: "/index/hero/12x12-convoy/modal/modal-container.html"
+    target: "modal"
+    text: "LAUNCH VIDEO"
+    role: "button"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"wrangler\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "hero-1-button-launch-video",
+      "data-cats-id": "LAUNCH VIDEO",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 40:
+    data-fe-id: "Button"
+    data-lid: "hero-1-explore-the-2026-cherokee"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":"cherokee"}"
+    href: "/cherokee.html"
+    target: "_self"
+    text: "EXPLORE THE  2026 CHEROKEE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"cherokee\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "hero-1-explore-the-2026-cherokee",
+      "data-cats-id": "EXPLORE THE  2026 CHEROKEE",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 41:
+    data-fe-id: "Button"
+    data-lid: "button-discover-fox-factory"
+    data-context: "{"brand":"jeep","year":"2026","vehicle":"wrangler"}"
+    href: "/exit.html?url=https://vehicles.ridefox.com/pages/jeep-commando"
+    target: "_blank"
+    text: "DISCOVER FOX FACTORY(Open in a new window)"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2026\",\"vehicle\":\"wrangler\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "button-discover-fox-factory",
+      "data-cats-id": "DISCOVER FOX FACTORY",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 42:
+    data-fe-id: "Button"
+    data-lid: "button-explore-limited-editions"
+    data-context: "{"brand":"jeep","year":"","vehicle":""}"
+    href: "/buzz-models.html  "
+    target: "_self"
+    text: "EXPLORE LIMITED EDITIONS"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"\",\"vehicle\":\"\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "button-explore-limited-editions",
+      "data-cats-id": "EXPLORE LIMITED EDITIONS",
+      "data-adobe-linktype": "nav",
+      "data-fe-id": "Button"
+}
+
+✅ Button 43:
+    data-fe-id: "Button"
+    data-lid: "jeep-life-explore-jeep-life"
+    data-context: "{"brand":"jeep","year":"","vehicle":""}"
+    href: "/jeep-life.html"
+    target: "_self"
+    text: "EXPLORE JEEP® LIFE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"\",\"vehicle\":\"\"}",
+      "data-lpos": "open-hero-panel-element",
+      "data-lid": "jeep-life-explore-jeep-life",
+      "data-cats-id": "EXPLORE JEEP® LIFE",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 44:
+    data-fe-id: "Button"
+    data-lid: "awards-explore"
+    data-context: "{"brand":"jeep","year":"2025"}"
+    href: "/jeep-life/awards.html"
+    target: "_self"
+    text: "EXPLORE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\",\"year\":\"2025\"}",
+      "data-lpos": "promotile",
+      "data-lid": "awards-explore",
+      "data-cats-id": "EXPLORE",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 45:
+    data-fe-id: "Button"
+    data-lid: "shop-now"
+    data-context: "{"brand":"jeep"}"
+    href: "https://www.gear.jeep.com/"
+    target: "_blank"
+    text: "SHOP NOW(Open in a new window)"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\"}",
+      "data-lpos": "promotile",
+      "data-lid": "shop-now",
+      "data-cats-id": "SHOP NOW",
+      "data-adobe-linktype": "exit",
+      "data-fe-id": "Button"
+}
+
+✅ Button 46:
+    data-fe-id: "Button"
+    data-lid: "a-proud-sponsor-explore"
+    data-context: "{"brand":"jeep"}"
+    href: "/jeep-life.html"
+    target: "_self"
+    text: "EXPLORE"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\"}",
+      "data-lpos": "promotile",
+      "data-lid": "a-proud-sponsor-explore",
+      "data-cats-id": "EXPLORE",
+      "data-adobe-linktype": "cta",
+      "data-fe-id": "Button"
+}
+
+✅ Button 47:
+    data-fe-id: "Button"
+    data-lid: "promotile-follow-us-on-youtube"
+    data-context: "{"brand":"jeep"}"
+    href: "/exit.html?tname=jeep_youtube&url=https://www.youtube.com/user/thejeepchannel"
+    target: "_blank"
+    text: "FOLLOW US ON YOUTUBE(Open in a new window)"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\"}",
+      "data-lpos": "promotile",
+      "data-lid": "promotile-follow-us-on-youtube",
+      "data-cats-id": " FOLLOW US ON YOUTUBE",
+      "data-adobe-linktype": "social",
+      "data-fe-id": "Button"
+}
+
+✅ Button 48:
+    data-fe-id: "Button"
+    data-lid: "promo-tile-follow-us-on-instagram"
+    data-context: "{"brand":"jeep"}"
+    href: "/exit.html?tname=jeep_instagram&url=https://www.instagram.com/Jeep/"
+    target: "_blank"
+    text: "FOLLOW US ON INSTAGRAM(Open in a new window)"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\"}",
+      "data-lpos": "promotile",
+      "data-lid": "promo-tile-follow-us-on-instagram",
+      "data-cats-id": " FOLLOW US ON INSTAGRAM",
+      "data-adobe-linktype": "social",
+      "data-fe-id": "Button"
+}
+
+✅ Button 49:
+    data-fe-id: "Button"
+    data-lid: "promo-tile-follow-us-on-facebook"
+    data-context: "{"brand":"jeep"}"
+    href: "/exit.html/?tname=jeep_facebook&message=true&url=http://www.facebook.com/jeep"
+    target: "_blank"
+    text: "FOLLOW US ON FACEBOOK(Open in a new window)"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\"}",
+      "data-lpos": "promotile",
+      "data-lid": "promo-tile-follow-us-on-facebook",
+      "data-cats-id": " FOLLOW US ON FACEBOOK",
+      "data-adobe-linktype": "social",
+      "data-fe-id": "Button"
+}
+
+✅ Button 50:
+    data-fe-id: "Button"
+    data-lid: "promotile-follow-us-on-twitter"
+    data-context: "{"brand":"jeep"}"
+    href: "/exit.html?tname=jeep_twitter&message=true&url=http://twitter.com/Jeep"
+    target: "_blank"
+    text: "FOLLOW US ON TWITTER(Open in a new window)"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\"}",
+      "data-lpos": "promotile",
+      "data-lid": "promotile-follow-us-on-twitter",
+      "data-cats-id": " FOLLOW US ON TWITTER",
+      "data-adobe-linktype": "social",
+      "data-fe-id": "Button"
+}
+
+✅ Button 51:
+    data-fe-id: "Button"
+    data-lid: "promotile-follow-us-on-linkedin"
+    data-context: "{"brand":"jeep"}"
+    href: "/exit.html?tname=jeep_youtube&url=https://www.linkedin.com/company/jeep"
+    target: "_blank"
+    text: "FOLLOW US ON LINKEDIN(Open in a new window)"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\"}",
+      "data-lpos": "promotile",
+      "data-lid": "promotile-follow-us-on-linkedin",
+      "data-cats-id": " FOLLOW US ON LINKEDIN",
+      "data-adobe-linktype": "social",
+      "data-fe-id": "Button"
+}
+
+✅ Button 52:
+    data-fe-id: "Button"
+    data-lid: "promotile-follow-us-on-tiktok"
+    data-context: "{"brand":"jeep"}"
+    href: "/exit.html?tname=jeep_tiktok&url=https://www.tiktok.com/@jeep"
+    target: "_blank"
+    text: "FOLLOW US ON TIKTOK(Open in a new window)"
+    role: "link"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-context": "{\"brand\":\"jeep\"}",
+      "data-lpos": "promotile",
+      "data-lid": "promotile-follow-us-on-tiktok",
+      "data-cats-id": " FOLLOW US ON TIKTOK",
+      "data-adobe-linktype": "social",
+      "data-fe-id": "Button"
+}
+
+✅ Button 53:
+    data-fe-id: "Button"
+    data-lid: "search"
+    data-context: "(NO DATA-CONTEXT)"
+    text: "Search"
+    role: "button"
+    visible: 👁️ Yes
+    All data-* attributes: {
+      "data-react": "true",
+      "data-lpos": "footer",
+      "data-lid": "search",
+      "data-cats-id": "Search",
+      "data-adobe-linktype": "func",
+      "data-fe-id": "Button"
+}
+
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+
+✅ Data saved to: tests_output/button-fe-id-jeep-2026-04-07T00-06-03-923Z.json
+✅ CSV saved to: tests_output/button-fe-id-jeep-2026-04-07T00-06-03-923Z.csv
+
+·
+  1 passed (17.1s)
